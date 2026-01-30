@@ -1,0 +1,14 @@
+{
+  "tracking": {
+    "script": "https://ih.xalunerys.online/track.js?rtkcmpid=697cd44193ba48f6ba9fef11"
+  },
+  "vsl": {
+    "clickUrl": "https://ih.xalunerys.online/click",
+    "playerId": "vid-6844d8237e9d33ff10d67b22",
+    "playerScript": "https://scripts.converteai.net/0c720c90-e7e2-43bb-bf68-a9f95307d607/players/6844d8237e9d33ff10d67b22/v4/player.js",
+    "smartPlayerScript": "https://scripts.converteai.net/lib/js/smartplayer-wc/v4/smartplayer.js"
+  },
+  "cta": {
+    "delay": 2322000
+  }
+}
